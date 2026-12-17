@@ -2,11 +2,11 @@
 
 
 
-Network Working Group                                          P. Dingle
-Internet-Draft                                                 Microsoft
+TBD                                                            P. Dingle
+Internet-Draft                                             Ping Identity
 Intended status: Informational                                D. H. Saxe
-Expires: 14 May 2027                     Full Frontal Nerdity Industries
-                                                        10 November 2026
+Expires: 20 June 2027                    Full Frontal Nerdity Industries
+                                                        17 December 2026
 
 
                Credential Management Security properties
@@ -45,7 +45,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 14 May 2027.
+   This Internet-Draft will expire on 20 June 2027.
 
 Copyright Notice
 
@@ -209,9 +209,9 @@ Table of Contents
 
    *  Per-claim: individual claims can be revealed or withheld at
       presentation time.  The mechanism may be a salted hash over each
-      claim, as in an SD-JWT [RFC9901] or an ISO mdoc, or a zero-
-      knowledge proof over the issuer's signature, as in a credential
-      signed with the BBS signature scheme
+      claim, as in an SD-JWT [RFC9901] or an ISO mdoc [ISO18013-5], or a
+      zero-knowledge proof over the issuer's signature, as in a
+      credential signed with the BBS signature scheme
       [I-D.irtf-cfrg-bbs-signatures].
 
    *  Predicate: a statement about a claim can be proven without
@@ -630,9 +630,9 @@ Table of Contents
    [I-D.ietf-oauth-sd-jwt-vc]
               Terbu, O., Fett, D., and B. Campbell, "SD-JWT-based
               Verifiable Digital Credentials (SD-JWT VC)", Work in
-              Progress, Internet-Draft, draft-ietf-oauth-sd-jwt-vc-26, 6
-              November 2026, <https://datatracker.ietf.org/doc/html/
-              draft-ietf-oauth-sd-jwt-vc-26>.
+              Progress, Internet-Draft, draft-ietf-oauth-sd-jwt-vc-28,
+              30 November 2026, <https://datatracker.ietf.org/doc/html/
+              draft-ietf-oauth-sd-jwt-vc-28>.
 
    [I-D.ietf-oauth-transaction-tokens]
               Tulshibagwale, A., Fletcher, G., and P. Kasselman,
@@ -644,17 +644,17 @@ Table of Contents
    [I-D.irtf-cfrg-bbs-per-verifier-linkability]
               Kalos, V. and G. M. Bernstein, "BBS per Verifier
               Linkability", Work in Progress, Internet-Draft, draft-
-              irtf-cfrg-bbs-per-verifier-linkability-03, 29 June 2026,
-              <https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-
-              bbs-per-verifier-linkability-03>.
+              irtf-cfrg-bbs-per-verifier-linkability-07, 15 December
+              2026, <https://datatracker.ietf.org/doc/html/draft-irtf-
+              cfrg-bbs-per-verifier-linkability-07>.
 
    [I-D.irtf-cfrg-bbs-signatures]
               Looker, T., Kalos, V., Whitehead, A., Lodder, M., and G.
               M. Bernstein, "The BBS Signature Scheme", Work in
               Progress, Internet-Draft, draft-irtf-cfrg-bbs-signatures-
-              14, 29 October 2026,
+              16, 15 December 2026,
               <https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-
-              bbs-signatures-14>.
+              bbs-signatures-16>.
 
    [ISO18013-5]
               International Organization for Standardization, "Personal
@@ -817,8 +817,8 @@ Appendix A.  Applying the Properties to Common Credential Types
       mutual TLS.  See [SPIFFE-X509-SVID].
 
    *  *SPIFFE JWT-SVID* — the same workload identity expressed as a
-      signed JWT and presented as a bearer token [RFC6750] to services
-      that cannot terminate mutual TLS.  See [SPIFFE-JWT-SVID].
+      signed JWT [RFC7519] and presented as a bearer token [RFC6750] to
+      services that cannot terminate mutual TLS.  See [SPIFFE-JWT-SVID].
 
    *  *mTLS certificate* — a client certificate issued by a Web PKI or
       private CA outside of any SPIFFE trust domain, presented during
@@ -1984,8 +1984,8 @@ Acknowledgments
 Authors' Addresses
 
    Pamela Dingle
-   Microsoft
-   Email: pamela.dingle@microsoft.com
+   Ping Identity
+   Email: pdingle@pingidentity.com
 
 
    Dean H. Saxe
