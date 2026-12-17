@@ -3,10 +3,10 @@
 
 
 TBD                                                            P. Dingle
-Internet-Draft                                                 Microsoft
+Internet-Draft                                             Ping Identity
 Intended status: Informational                                D. H. Saxe
-Expires: 19 May 2027                     Full Frontal Nerdity Industries
-                                                        15 November 2026
+Expires: 20 June 2027                    Full Frontal Nerdity Industries
+                                                        17 December 2026
 
 
                Credential Management Security properties
@@ -45,7 +45,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 19 May 2027.
+   This Internet-Draft will expire on 20 June 2027.
 
 Copyright Notice
 
@@ -630,9 +630,9 @@ Table of Contents
    [I-D.ietf-oauth-sd-jwt-vc]
               Terbu, O., Fett, D., and B. Campbell, "SD-JWT-based
               Verifiable Digital Credentials (SD-JWT VC)", Work in
-              Progress, Internet-Draft, draft-ietf-oauth-sd-jwt-vc-26, 6
-              November 2026, <https://datatracker.ietf.org/doc/html/
-              draft-ietf-oauth-sd-jwt-vc-26>.
+              Progress, Internet-Draft, draft-ietf-oauth-sd-jwt-vc-28,
+              30 November 2026, <https://datatracker.ietf.org/doc/html/
+              draft-ietf-oauth-sd-jwt-vc-28>.
 
    [I-D.ietf-oauth-transaction-tokens]
               Tulshibagwale, A., Fletcher, G., and P. Kasselman,
@@ -644,17 +644,17 @@ Table of Contents
    [I-D.irtf-cfrg-bbs-per-verifier-linkability]
               Kalos, V. and G. M. Bernstein, "BBS per Verifier
               Linkability", Work in Progress, Internet-Draft, draft-
-              irtf-cfrg-bbs-per-verifier-linkability-03, 29 June 2026,
-              <https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-
-              bbs-per-verifier-linkability-03>.
+              irtf-cfrg-bbs-per-verifier-linkability-07, 15 December
+              2026, <https://datatracker.ietf.org/doc/html/draft-irtf-
+              cfrg-bbs-per-verifier-linkability-07>.
 
    [I-D.irtf-cfrg-bbs-signatures]
               Looker, T., Kalos, V., Whitehead, A., Lodder, M., and G.
               M. Bernstein, "The BBS Signature Scheme", Work in
               Progress, Internet-Draft, draft-irtf-cfrg-bbs-signatures-
-              14, 29 October 2026,
+              16, 15 December 2026,
               <https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-
-              bbs-signatures-14>.
+              bbs-signatures-16>.
 
    [ISO18013-5]
               International Organization for Standardization, "Personal
@@ -1984,8 +1984,8 @@ Acknowledgments
 Authors' Addresses
 
    Pamela Dingle
-   Microsoft
-   Email: pamela.dingle@microsoft.com
+   Ping Identity
+   Email: pdingle@pingidentity.com
 
 
    Dean H. Saxe
