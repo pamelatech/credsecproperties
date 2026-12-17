@@ -28,8 +28,8 @@ venue:
 author:
  -
     fullname: Pamela Dingle
-    organization: Microsoft
-    email: pamela.dingle@microsoft.com
+    organization: Ping Identity
+    email: pdingle@pingidentity.com
  -
     fullname: Dean H. Saxe
     organization: Full Frontal Nerdity Industries
