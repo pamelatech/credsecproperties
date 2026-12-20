@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-19T05:35:20.849294+00:00",
+  "timestamp": "2026-12-20T03:19:21.874973+00:00",
   "repo": "pamelatech/credsecproperties",
   "labels": [
     {
@@ -373,11 +373,13 @@
       "state": "OPEN",
       "author": "pamelatech",
       "authorAssociation": "OWNER",
-      "assignees": [],
+      "assignees": [
+        "deansaxe"
+      ],
       "labels": [],
       "body": "As discussed July 4, crypto-agility should be a security property,  question is - is it operational or inherent?    I would argue that it is inherent, in that the standards that sit behind the credential need to be capable of supporting quantum-safe algorithms.  The question is, is it crypto agility that is the property or quantum safety or both?",
       "createdAt": "2026-07-04T16:36:35Z",
-      "updatedAt": "2026-08-21T15:48:59Z",
+      "updatedAt": "2026-12-17T21:37:37Z",
       "closedAt": null,
       "comments": [
         {
@@ -386,6 +388,13 @@
           "body": "I would argue it is both operational and inherent.  \n\nInherent: The protocol support exists\nOperational: The deployment supports changing key types over time.\n\nThoughts?",
           "createdAt": "2026-08-21T15:48:59Z",
           "updatedAt": "2026-08-21T15:48:59Z"
+        },
+        {
+          "author": "deansaxe",
+          "authorAssociation": "COLLABORATOR",
+          "body": "We need to bring this back to the forefront with the recent PQC work.\n",
+          "createdAt": "2026-12-17T21:37:34Z",
+          "updatedAt": "2026-12-17T21:37:34Z"
         }
       ]
     },
@@ -2610,6 +2619,34 @@
           "updatedAt": "2026-11-15T19:41:08Z"
         }
       ],
+      "reviews": []
+    },
+    {
+      "number": 61,
+      "id": "PR_kwDON4ikis8AAAABX2rdKw",
+      "title": "Change author organization and email for Pamela Dingle",
+      "url": "https://github.com/pamelatech/credsecproperties/pull/61",
+      "state": "MERGED",
+      "author": "pamelatech",
+      "authorAssociation": "OWNER",
+      "assignees": [],
+      "labels": [],
+      "body": "Updated author information for Pamela Dingle.",
+      "createdAt": "2026-12-17T21:25:04Z",
+      "updatedAt": "2026-12-17T21:26:08Z",
+      "baseRepository": "pamelatech/credsecproperties",
+      "baseRefName": "main",
+      "baseRefOid": "39a180dd54c94b72cb2de6b91ce940573a4e049e",
+      "headRepository": "pamelatech/credsecproperties",
+      "headRefName": "pamelatech-patch-1",
+      "headRefOid": "10843edf799cd913bef5c247b3eed1279fb487dc",
+      "closedAt": "2026-12-17T21:26:08Z",
+      "mergedAt": "2026-12-17T21:26:08Z",
+      "mergedBy": "deansaxe",
+      "mergeCommit": {
+        "oid": "2f488d64908475df2cdb964b5b61da4f42612ff8"
+      },
+      "comments": [],
       "reviews": []
     }
   ]
