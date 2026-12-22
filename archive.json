@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-20T03:19:21.874973+00:00",
+  "timestamp": "2026-12-22T05:14:30.295281+00:00",
   "repo": "pamelatech/credsecproperties",
   "labels": [
     {
@@ -555,6 +555,56 @@
       "body": "Part of #56.\n\n- \"Tamper Proofness\" promises more than a signature gives. \"Integrity Protection\" (or \"Tamper Evidence\") matches what the mechanisms provide.\n- Security Considerations says \"This document has no security considerations.\" For a security-properties vocabulary, reviewers may push on that; a short section on misuse of the labels (for example, rating a deployment rather than a credential type) could help.\n- Typo in Replayability: \"crentials\".\n",
       "createdAt": "2026-11-18T06:05:01Z",
       "updatedAt": "2026-11-18T06:05:01Z",
+      "closedAt": null,
+      "comments": []
+    },
+    {
+      "number": 62,
+      "id": "I_kwDON4ikis8AAAABqbCgsw",
+      "title": "Add guidance on choosing a credential, not just describing one",
+      "url": "https://github.com/pamelatech/credsecproperties/issues/62",
+      "state": "OPEN",
+      "author": "deansaxe",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [
+        "deansaxe"
+      ],
+      "labels": [],
+      "body": "The draft is a taxonomy. It describes what properties a credential has and stops there. It does not help anyone decide which credential to use for a given job, and that is the part that would make this a BCP rather than a description.\n\nOpen questions:\n\n- Scope the guidance to the credential types in Appendix A, or state general rules that apply to anything scored against the property set?\n- Does normative selection guidance change our intended status? We are `category: info` today; a BCP is a different target. A BCP also commits us to maintenance \u2014 selection advice goes stale as the technology moves, and we would be signing up to revise it.\n- Does this belong in this document or a companion draft?\n\nChanges if we proceed:\n\n- Add a section mapping use cases to property profiles: which properties to require, which to avoid, and why.\n- Cover a handful of common cases in depth rather than every combination.\n- State the tradeoffs where properties pull against each other \u2014 unlinkability vs. auditability, recoverability vs. containment, selective disclosure vs. verifier simplicity.\n",
+      "createdAt": "2026-12-20T19:47:44Z",
+      "updatedAt": "2026-12-20T19:48:46Z",
+      "closedAt": null,
+      "comments": []
+    },
+    {
+      "number": 63,
+      "id": "I_kwDON4ikis8AAAABqbFKLA",
+      "title": "Do a literature review of existing credential taxonomies",
+      "url": "https://github.com/pamelatech/credsecproperties/issues/63",
+      "state": "OPEN",
+      "author": "deansaxe",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "The introduction asserts that \"there is no specific vocabulary that describes exactly what a given credential should be expected to do, or why exactly it can be called secure.\"\n\nOpen questions:\n\n- Does that claim hold up? If prior art already covers part of this, do we narrow it or explicitly position against the existing work?\n- How wide do we cast? IETF only, or other SDOs as well \u2014 W3C, ISO, FIDO, OIDF, NIST, ETSI. Broader scope is possible but changes what document we are writing.\n- Does the survey ship as a section, an appendix, or stay as working notes that only justify the claims we make?\n\nChanges:\n\n- Survey existing credential taxonomies and property vocabularies. At minimum NIST SP 800-63, the W3C VC data model privacy sections, ETSI TR 119 476, ISO/IEC 18013, and the FIDO and OIDF material we already cite.\n- For each, record what it covers and where it stops, so we can point at a specific gap instead of asserting one.\n- Feed the result into the introduction's novelty claim rather than leaving the two independent.\n",
+      "createdAt": "2026-12-20T19:51:19Z",
+      "updatedAt": "2026-12-20T19:51:19Z",
+      "closedAt": null,
+      "comments": []
+    },
+    {
+      "number": 64,
+      "id": "I_kwDON4ikis8AAAABqbHAIA",
+      "title": "Rework the abstract and introduction",
+      "url": "https://github.com/pamelatech/credsecproperties/issues/64",
+      "state": "OPEN",
+      "author": "deansaxe",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "The abstract is a single sentence and the introduction leads with what is missing from the field rather than with what this document does.\n\nProposed changes:\n\n- Rewrite the abstract to state what the document provides, and name the property classes rather than gesturing at \"security characteristics\".\n- Open the introduction with the taxonomy and its purpose. Move the gap statement later and bound it to whatever #63 actually supports.\n- Drop \"To address this shortcoming\".\n- Keep the plain-language goal, but move it out of the opening paragraph so it is not the first thing a reader meets.\n- Leave the scope exclusions alone; administration and negative uses being out of scope is fine as written.\n",
+      "createdAt": "2026-12-20T19:53:48Z",
+      "updatedAt": "2026-12-20T19:53:48Z",
       "closedAt": null,
       "comments": []
     }
